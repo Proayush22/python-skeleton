@@ -1,4 +1,4 @@
-Hand Raise & Gesture Detection Using MediaPipe + OpenCV
+# Hand Raise & Gesture Detection Using MediaPipe + OpenCV
 
 This project uses MediaPipe Pose and MediaPipe Hands to detect when a user raises their hand and when they perform a specific tribute-style hand gesture (index, middle, and ring fingers up; thumb and pinky down). The script displays a side-by-side view of the raw webcam feed and an annotated version showing detected poses and hands.
 
